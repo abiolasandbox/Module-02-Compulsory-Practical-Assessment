@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn about frontend development.">
+    <title>My Website</title>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="home">
+        <h1>My Website</h1>
+        <p>Welcome</p>
+        <img src="me.jpg" alt="Portrait of the website owner">
+      </section>
+      <section id="about">
+        <h2>About</h2>
+        <h3>Frontend Development</h3>
+        <p>
+          Frontend development involves building the part of an
+          application users interact with.
+        </p>
+        <p>Things frontend developers learn:</p>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </section>
+      <section id="projects">
+        <h2>Projects</h2>
+        <p>My projects will be listed here.</p>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Your details</legend>
+            <p>
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+              >
+            </p>
+            <p>
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+              >
+            </p>
+            <p>
+              <label for="phone">Phone</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                autocomplete="tel"
+              >
+            </p>
+          </fieldset>
+          <fieldset>
+            <legend>Your message</legend>
+            <p>
+              <label for="subject">Subject</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                required
+              >
+            </p>
+            <p>
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+              ></textarea>
+            </p>
+          </fieldset>
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
